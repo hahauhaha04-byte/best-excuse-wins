@@ -9,6 +9,3 @@ A make.fun entry: a program that writes one short line — the funniest excuse f
 [Best Excuse Wins on make.fun](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
 
 Run `python3 main.py` and it writes the entry to `/output/entry.txt`.
-
-
-
